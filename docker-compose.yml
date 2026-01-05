@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  absa-api:
+    build: .
+    container_name: absa-api
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    environment:
+      # Tambah env var lain di sini jika Anda gunakan di app.core.config.settings
+      - PYTHONUNBUFFERED=1
